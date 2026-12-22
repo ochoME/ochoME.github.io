@@ -1,0 +1,46 @@
+# Octavio Meza Liotti
+
+> Freelance designer with 15+ years in product and industrial design, 3D modeling and rendering, graphic design, game art, vehicles, CAD and Class A surfacing. Remote, worldwide.
+
+I'm Octavio Meza Liotti, a designer with 15+ years of work in industrial and product design, 3D modeling and rendering in Blender and Unreal Engine, graphic design and layout, game textures, special vehicles and Class A surfacing in Autodesk Alias. I also write code and work with suppliers in China. Studios and brands hire me remotely, for one task or a few months.
+
+Contact: octaviomezaliotti@gmail.com
+Portfolio: https://www.behance.net/ochomeza
+LinkedIn: https://www.linkedin.com/in/ochomeza
+Availability: freelance and remote contracts, worldwide. Based in Argentina (UTC-3).
+Languages: Spanish (native), English (professional), Italian (written).
+
+## Services
+- [Industrial and product design](https://ochome.github.io/services/industrial-product-design.html): Consumer products, bikes, skateboards, audio, musical instruments, footwear and fashion, from idea to a tested prototype.
+- [3D modeling and visualization](https://ochome.github.io/services/3d-visualization.html): Product renders, marketing images, technical visuals and optimized real-time assets for Unreal Engine 5.
+- [Graphic design and layout](https://ochome.github.io/services/graphic-design-layout.html): Brand assets, product sheets, catalogs, listing images, editorial layout and video for automotive and product brands.
+- [Automotive and transport design](https://ochome.github.io/services/automotive-design.html): Concepts, body kits, aftermarket parts and special vehicles, designed with fitment and production in mind.
+- [CAD and engineering](https://ochome.github.io/services/cad-engineering.html): Production CAD for machinery, special vehicles and custom fabrication: design for manufacturing, CNC-ready models and reverse engineering.
+- [Class A surface modeling](https://ochome.github.io/services/class-a-surface-modeling.html): Exterior and interior surfaces in Autodesk Alias, from CAS to Class A and B, with clean continuity and production-ready data.
+- [Programming and automation](https://ochome.github.io/services/python-c-programming.html): Python and C tools that automate design and production work, plus AI-assisted workflows. I built my own image generator before today's AI image tools existed.
+- [Suppliers and manufacturing in China](https://ochome.github.io/services/china-sourcing.html): For companies that make or import products in China: supplier coordination, factory follow-up and order reconciliations, backed by the design files and specs.
+
+## Selected projects
+- [Special vehicles: fire trucks and public safety builds](https://ochome.github.io/work/special-vehicles-fire-trucks.html): More than 25 special-vehicle projects, including fire trucks and public safety vehicles, designed and taken to production as chief designer at TECIN. Role: Chief designer at TECIN, Argentina, 2012 to 2018.
+- [Mathas Guitars, guitar and hardware design](https://ochome.github.io/work/mathas-guitars-product-design.html): Product design and production drawings for guitars and hardware for Mathas Guitars, a US instrument maker. Role: Product designer for Mathas Guitars, USA, 2015 to 2018. Remote.
+- [Bolsa contra mosquito, textures for a video game](https://ochome.github.io/work/bolsa-contra-mosquito-game-texturing.html): Textured 3D assets for Bolsa contra mosquito, a video game set in a city taken over by mutant mosquitoes: graffiti walls, streets, an abandoned car and the mosquito character. Role: 3D texturing for the game's assets.
+- [FOX Racing, Alias modeling for off-road accessories](https://ochome.github.io/work/fox-racing-alias-modeling.html): Production surface models in Autodesk Alias for FOX off-road programs, including the Black Widow and Rocky Ridge lifted trucks, done remotely for a US team. Role: Automotive Alias modeler for FOX Racing / FOX Springs, USA, 2022 to 2023. Remote.
+- [BMW 316 E21, a classic rebuilt in 3D](https://ochome.github.io/work/bmw-316-e21-3d-model.html): A full 3D model of a BMW 316 E21, a personal project that mixes surface modeling with car culture. Role: Personal project. 3D modeling and renders.
+- [Skateboard system design, from concept to drawings](https://ochome.github.io/work/skateboard-system-design.html): Design of a skateboard system, from concept and form to 3D models and manufacturing drawings for each part. Role: Product design, CAD and technical drawings.
+- [Hybrid Riot Vehicle, special vehicle concept](https://ochome.github.io/work/hybrid-riot-vehicle.html): Design of a hybrid riot control vehicle: a public safety vehicle concept that balances protection, visibility and a strong presence. Role: Vehicle design and 3D modeling.
+- [Pagani Utopia, Class A surfacing study in Autodesk Alias](https://ochome.github.io/work/pagani-utopia-class-a-surfacing.html): A Class A surfacing study of the Pagani Utopia exterior, modeled in Autodesk Alias to show surface continuity, highlight flow and patch layout. Role: Personal study. Surface modeling, checks and renders.
+- [Alias and Class A surfacing: concepts and course work](https://ochome.github.io/work/alias-class-a.html): Car concepts and studies modeled in Autodesk Alias: Faraday Future, the CarEightRun scene in Unreal Engine 5, Alias course exercises with patch layout, zebra checks and reverse engineering, and other concepts.
+
+## Experience
+- Now: Revolution Supply, Automotive product designer and 3D artist, remote
+- 2021–now: L.A. OFI, Technical artist and 3D asset designer, remote
+- 2022–now: Universidad Nacional del Nordeste, Lecturer in design representation
+- 2022–2023: FOX Racing / FOX Springs, USA, Automotive Alias modeler
+- 2020–2021: Partouch Concepts, USA, Industrial designer and 3D modeler
+- 2019–2022: Learning Alias Academy, Spain, Autodesk Alias mentor
+- 2015–2018: Mathas Guitars, USA, Product designer, guitars and hardware
+- 2012–2018: TECIN, Argentina, Chief designer, special vehicles
+- 2008–2011: Essiste, PSA programs, Automotive surface modeler on BMW, Audi and Peugeot programs
+
+## Spanish version
+- [Inicio en español](https://ochome.github.io/es/)
