@@ -92,3 +92,14 @@ details p{color:var(--mut)}
 .slot figcaption{font-size:14px;color:#9aa0a8;margin-top:8px}
 .slot .pht{font-size:16px}
 .ph.hero-img{aspect-ratio:4/3}
+.fgroup{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:28px 0 14px}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.feat{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.feat .ph{border-radius:0;display:block}
+.fbody{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.fbody h3{margin:0}
+.fk{color:var(--mut);margin:4px 0 14px;font-size:15px}
+.feat dl{margin:0 0 16px;flex:1}
+.feat dt{font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-top:12px}
+.feat dd{margin:4px 0 0;color:var(--mut);font-size:15px}
+@media (max-width:760px){.feats{grid-template-columns:minmax(0,1fr)}}
